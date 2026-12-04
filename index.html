@@ -533,7 +533,7 @@
       </div>
       <div class="right">
         <button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle light or dark theme"><i class="fa-solid fa-circle-half-stroke"></i></button>
-        <a class="icon-btn" href="https://github.com/mahirlabibdihan/SWE-Xplorer" title="GitHub" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
+        <a class="icon-btn" href="https://github.com/kagnlp/SWE-Xplorer" title="GitHub" aria-label="GitHub repository"><i class="fa-brands fa-github"></i></a>
       </div>
     </div>
   </nav>
@@ -556,7 +556,7 @@
         <p class="authors" id="authors"></p>
         <div class="btn-row">
           <a class="btn disabled" title="Coming soon" aria-disabled="true"><i class="fa-solid fa-file-lines"></i> Paper <small>soon</small></a>
-          <a class="btn primary" href="https://github.com/mahirlabibdihan/SWE-Xplorer"><i class="fa-brands fa-github"></i> Code</a>
+          <a class="btn primary" href="https://github.com/kagnlp/SWE-Xplorer"><i class="fa-brands fa-github"></i> Code</a>
           <a class="btn" href="https://github.com/mahirlabibdihan/SWE-Xplorer-Experiments"><i class="fa-solid fa-folder-tree"></i> Trajectories</a>
           <a class="btn" href="#try"><i class="fa-solid fa-display"></i> Demo GUI</a>
           <a class="btn" href="#cite"><i class="fa-solid fa-quote-right"></i> BibTeX</a>
@@ -789,10 +789,10 @@
             <li><i class="fa-solid fa-laptop-code"></i><div><b>Runs locally.</b> Linux, macOS, or Windows via Git Bash (no WSL); any OpenRouter, OpenAI, Anthropic, Gemini, DeepSeek or vLLM model.</div></li>
           </ul>
           <div class="tabs seg" id="cmd-tabs"><button class="on" data-c="gui">Demo GUI</button><button data-c="vscode">VS Code</button><button data-c="bench">SWE-bench</button></div>
-          <div class="codeblock" data-c="gui"><button class="copy">Copy</button><pre><span class="p">$ </span>git clone --recurse-submodules https://github.com/mahirlabibdihan/SWE-Xplorer.git
+          <div class="codeblock" data-c="gui"><button class="copy">Copy</button><pre><span class="p">$ </span>git clone --recurse-submodules https://github.com/kagnlp/SWE-Xplorer.git
 <span class="p">$ </span>cd SWE-Xplorer &amp;&amp; uv sync --extra dev
 <span class="p">$ </span>uv run python scripts/swe_xplorer.py   <span class="c"># opens http://127.0.0.1:8765</span></pre></div>
-          <div class="codeblock" data-c="vscode" style="display:none"><button class="copy">Copy</button><pre><span class="p">$ </span>git clone --recurse-submodules https://github.com/mahirlabibdihan/SWE-Xplorer.git
+          <div class="codeblock" data-c="vscode" style="display:none"><button class="copy">Copy</button><pre><span class="p">$ </span>git clone --recurse-submodules https://github.com/kagnlp/SWE-Xplorer.git
 <span class="p">$ </span>cd SWE-Xplorer &amp;&amp; pip install -e .
 <span class="p">$ </span>cd vscode-extension &amp;&amp; npm run package   <span class="c"># builds swe-xplorer-&lt;version&gt;.vsix</span>
 <span class="p">$ </span>code --install-extension swe-xplorer-*.vsix
@@ -818,7 +818,7 @@
   <footer>
     <div class="wrap">
       <span><b class="x">SWE-X</b>plorer · built on <a href="https://github.com/SWE-agent/mini-swe-agent">mini-swe-agent</a></span>
-      <span class="sp"><a href="https://github.com/mahirlabibdihan/SWE-Xplorer"><i class="fa-brands fa-github"></i> mahirlabibdihan/SWE-Xplorer</a></span>
+      <span class="sp"><a href="https://github.com/kagnlp/SWE-Xplorer"><i class="fa-brands fa-github"></i> kagnlp/SWE-Xplorer</a></span>
     </div>
   </footer>
 
@@ -937,7 +937,7 @@ function renderAuthors() {
   const affs = AFFILIATIONS.map((x, i) => (multi ? `<sup>${i + 1}</sup>` : "") + x).join(" &nbsp;·&nbsp; ");
   $("#authors").innerHTML = `${names}<br><span style="font-size:13.5px">${affs}</span>`;
   const bibAuthors = AUTHORS.map((a) => { const p = a.name.split(" "); return `${p.pop()}, ${p.join(" ")}`; }).join(" and ");
-  $("#bibtex").textContent = `@article{${BIB_KEY},\n  title   = {SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search},\n  author  = {${bibAuthors}},\n  year    = {2026},\n  url     = {https://github.com/mahirlabibdihan/SWE-Xplorer}\n}`;
+  $("#bibtex").textContent = `@article{${BIB_KEY},\n  title   = {SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search},\n  author  = {${bibAuthors}},\n  year    = {2026},\n  url     = {https://github.com/kagnlp/SWE-Xplorer}\n}`;
 }
 
 function initTheme() {
